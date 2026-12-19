@@ -41,4 +41,4 @@ brew untap matthew-eucaristo/tap
 - **nodekill**: `Formula/nodekill.rb`, the same way (steps in the nodekill repo's RELEASING.md).
 - **rustkill**: `Formula/rustkill.rb`, the same way (steps in the rustkill repo's RELEASING.md).
 - **lately**: `Formula/lately.rb`, the same way (steps in the lately repo's RELEASING.md).
-- **decruft**: `Formula/decruft.rb`, the same way (steps in the decruft repo's RELEASING.md). It `depends_on` fell, nodekill, rustkill and flutterkill from this tap, so release those first when their contract changes.
+- **decruft**: `Formula/decruft.rb`, the same way (steps in the decruft repo's RELEASING.md). It builds the standalone binary with Go.
